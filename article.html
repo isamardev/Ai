@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" id="metaDescription" content="">
+    <meta name="keywords" id="metaKeywords" content="">
+    <meta name="author" id="metaAuthor" content="">
+    <meta property="og:title" id="ogTitle" content="">
+    <meta property="og:description" id="ogDescription" content="">
+    <meta property="og:image" id="ogImage" content="">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" id="twitterTitle" content="">
+    <meta name="twitter:description" id="twitterDescription" content="">
+    <meta name="twitter:image" id="twitterImage" content="">
+    <title id="pageTitle">Article | Wizards of Marketing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="blog-styles.css">
+    <link rel="stylesheet" href="article-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">Wizards of Marketing</a>
+                <ul class="nav-links">
+                    <li><a href="index.html#mission">Mission</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#pricing">Pricing</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                </ul>
+                <button class="btn-primary" onclick="window.location.href='index.html'">Book a call</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Article Header -->
+    <article class="article-page">
+        <header class="article-header">
+            <div class="container-narrow">
+                <a href="blog.html" class="back-link">← Back to Blog</a>
+                <div id="articleBadge" class="article-source-badge"></div>
+                <h1 id="articleTitle" class="article-title"></h1>
+                <div id="articleMeta" class="article-meta-header"></div>
+            </div>
+        </header>
+
+        <!-- Featured Image -->
+        <div class="article-featured-image" id="articleImage"></div>
+
+        <!-- Article Content -->
+        <div class="container-narrow">
+            <div class="article-content" id="articleContent">
+                <!-- Article content will be loaded here -->
+            </div>
+
+            <!-- Article Footer -->
+            <div class="article-footer">
+                <div class="article-tags" id="articleTags"></div>
+                <div class="article-share">
+                    <h4>Share this article</h4>
+                    <div class="share-buttons">
+                        <button class="share-btn twitter" onclick="shareOnTwitter()">
+                            <span>𝕏</span> Share on X
+                        </button>
+                        <button class="share-btn facebook" onclick="shareOnFacebook()">
+                            <span>f</span> Share on Facebook
+                        </button>
+                        <button class="share-btn linkedin" onclick="shareOnLinkedIn()">
+                            <span>in</span> Share on LinkedIn
+                        </button>
+                        <button class="share-btn copy" onclick="copyLink()">
+                            <span>🔗</span> Copy Link
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Author Bio -->
+            <div class="author-bio" id="authorBio"></div>
+
+            <!-- Related Articles -->
+            <div class="related-articles">
+                <h3>Related Articles</h3>
+                <div id="relatedArticles" class="related-grid"></div>
+            </div>
+
+            <!-- Comments Section -->
+            <div class="comments-section">
+                <h3 class="comments-title">Comments <span id="commentsCount">(0)</span></h3>
+                
+                <!-- Comment Form -->
+                <form class="comment-form" id="commentForm">
+                    <h4>Leave a Comment</h4>
+                    <div class="form-group">
+                        <input type="text" id="commentName" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="commentEmail" placeholder="Your Email (won't be published)" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="commentText" placeholder="Your comment..." rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Post Comment</button>
+                </form>
+
+                <!-- Comments List -->
+                <div class="comments-list" id="commentsList">
+                    <!-- Comments will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-copyright">© 2025 Wizards of Marketing. All rights reserved.</div>
+                <nav class="footer-nav">
+                    <a href="index.html#mission">Mission</a>
+                    <a href="index.html#services">Services</a>
+                    <a href="index.html#pricing">Pricing</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="#" class="social-link">X (Twitter)</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="blog-data.js"></script>
+    <script src="article.js"></script>
+</body>
+</html>
+

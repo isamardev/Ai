@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Latest digital marketing insights, trends, and strategies. Read articles about AI, advertising, automation, and growth hacking.">
+    <meta name="keywords" content="digital marketing, AI marketing, advertising trends, marketing automation, growth strategies">
+    <meta name="author" content="Wizards of Marketing">
+    <title>Blog - Latest Marketing Insights & Trends | Wizards of Marketing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="blog-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">Wizards of Marketing</a>
+                <ul class="nav-links">
+                    <li><a href="index.html#mission">Mission</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#pricing">Pricing</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                </ul>
+                <button class="btn-primary" onclick="window.location.href='index.html'">Book a call</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Hero -->
+    <section class="blog-hero">
+        <div class="container">
+            <h1 class="hero-title">Marketing Insights & Trends</h1>
+            <p class="hero-subtitle">Stay ahead with daily articles on trending topics, AI marketing strategies, and growth tactics</p>
+            
+            <!-- Search & Filter -->
+            <div class="blog-controls">
+                <input type="text" id="searchInput" class="search-box" placeholder="Search articles...">
+                <select id="categoryFilter" class="filter-select">
+                    <option value="all">All Categories</option>
+                    <option value="trending">Google Trends</option>
+                    <option value="twitter">Twitter Trends</option>
+                    <option value="ai">AI & Technology</option>
+                    <option value="marketing">Marketing Strategy</option>
+                    <option value="seo">SEO & Content</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-label">Featured Article</h2>
+            <div id="featuredArticle" class="featured-article">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Articles -->
+    <section class="articles-section">
+        <div class="container">
+            <h2 class="section-title">Latest Articles</h2>
+            <div id="articlesGrid" class="articles-grid">
+                <!-- Will be populated by JavaScript -->
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button id="loadMoreBtn" class="btn-secondary btn-large">Load More Articles</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-box">
+                <h2>Get Daily Marketing Insights</h2>
+                <p>Subscribe to receive the latest trending topics and marketing strategies directly in your inbox</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-copyright">© 2025 Wizards of Marketing. All rights reserved.</div>
+                <nav class="footer-nav">
+                    <a href="index.html#mission">Mission</a>
+                    <a href="index.html#services">Services</a>
+                    <a href="index.html#pricing">Pricing</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="#" class="social-link">X (Twitter)</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="blog-data.js"></script>
+    <script src="blog.js"></script>
+</body>
+</html>
+
